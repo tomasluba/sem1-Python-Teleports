@@ -1,4 +1,4 @@
-# sem1-Python-Teleports
+# Python-Teleports
 
 Console-based board game implemented in Python as a university programming project.
 
